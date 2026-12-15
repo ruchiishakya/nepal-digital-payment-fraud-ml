@@ -57,8 +57,7 @@ much fraud is found when only the top 2% are reviewed.
 ![Recall by fraud type](images/recall_by_fraud_type.png)
 
 ## Checks (diagnostics only, nothing was tuned from them)
-- Shuffled-label test: PR-AUC 0.008, the same as random guessing, so the pipeline has no
-  label leakage
+- Shuffled-label test: PR-AUC 0.008, the same as random guessing, so this test found no leakage bug in the pipeline.
 - Without `is_collect_request`: PR-AUC falls from 0.258 to 0.112
 - Without receiver features: 0.145. Without velocity features: 0.173.
 
